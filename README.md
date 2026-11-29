@@ -1,2 +1,29 @@
 # HIVE.IX
-HIVE.IX: apps, websites, AI, video and ads. A neon animated site by SAV.
+
+A neon, animated website for HIVE.IX: app, website, AI, video and ad creation.
+
+Made by **Anathi Sithole (SAV)** in Matatiele, Eastern Cape, South Africa.
+
+## Features
+
+- Interactive neon honeycomb with animated bees
+- IX Bot, a scripted chat helper that prepares WhatsApp enquiries
+- Animated service cards for apps, websites, AI, video and ads
+- Moving picture gallery you can scroll, swipe and open
+- Drawing board with five brushes and four colour sets
+- Contact section and WhatsApp request form
+- Layout for phones and computers
+
+## Built with
+
+HTML, CSS and JavaScript in a single `index.html` file, with fonts from Google Fonts. No build step is needed.
+
+## Run it
+
+Open `index.html` in a web browser.
+
+## Contact
+
+Use the contact section on the website.
+
+© 2026 Anathi Sithole
