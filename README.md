@@ -27,3 +27,7 @@ Open `index.html` in a web browser.
 Use the contact section on the website.
 
 © 2026 Anathi Sithole
+
+## Website
+
+https://sitholeanathifortune-cell.github.io/HIVE.IX/
