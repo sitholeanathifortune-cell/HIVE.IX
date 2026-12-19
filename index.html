@@ -1,6 +1,6 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
-<title>HIVE.IX | Apps, Websites, Video &amp; Ads in Matatiele</title>
-<meta name="description" content="HIVE.IX creates apps, websites, AI designs, videos and adverts in Matatiele, Eastern Cape.">
+<title>HIVE.IX | Apps, Websites, Roblox Games &amp; Ads in Matatiele</title>
+<meta name="description" content="HIVE.IX creates apps, websites, Roblox games and other games, AI designs, videos and adverts in Matatiele, Eastern Cape.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Manrope:wght@400;600;800&display=swap">
@@ -262,7 +262,7 @@ footer .wrap{padding-bottom:110px}
     <div>
       <h1 aria-label="HIVE.IX"><span style="--i:0">H</span><span style="--i:1">I</span><span style="--i:2">V</span><span style="--i:3">E</span><span class="dot" style="--i:4">.</span><span style="--i:5">I</span><span style="--i:6">X</span></h1>
       <div class="lead">We generate <span class="rotor" id="rotor">apps</span></div>
-      <p class="sub">Apps, websites, AI creations, videos and ads, made with SAV in Matatiele.</p>
+      <p class="sub">Apps, websites, Roblox games, AI creations, videos and ads, made with SAV in Matatiele.</p>
       <div class="row">
         <a class="btn" href="#contact">Start your project</a>
         <a class="btn ghost" href="#play">Make a picture</a>
@@ -329,13 +329,14 @@ footer .wrap{padding-bottom:110px}
     <div class="text">
       <h2 style="margin-bottom:18px">Meet SAV</h2>
       <p>I am Anathi Sithole, also known as SAV, the owner of HIVE.IX.</p>
-      <p>HIVE.IX is where your idea becomes something people can open, watch and share: an app, a website, a video, an AI creation or an advert. Tell me what you have in mind and we will build it together.</p>
+      <p>HIVE.IX is where your idea becomes something people can open, watch and share: an app, a website, a Roblox game or other game, a video, an AI creation or an advert. Tell me what you have in mind and we will build it together.</p>
       <dl class="facts">
         <dt>Owner</dt><dd>Anathi Sithole (SAV)</dd>
         <dt>Based in</dt><dd>Matatiele, Eastern Cape, South Africa</dd>
         <dt>Email</dt><dd>sitholeanathifortune@gmail.com</dd>
         <dt>Mobile</dt><dd>+27 83 887 0080</dd>
       </dl>
+      <p style="margin-top:18px"><b>Games:</b> SAV also makes Roblox games and other games, from first idea to something friends can play.</p>
     </div>
   </div>
 </section>
@@ -370,7 +371,7 @@ footer .wrap{padding-bottom:110px}
 </section>
 </main>
 
-<footer><div class="wrap"><p style="margin:0 auto"><b>HIVE.IX</b> by Anathi Sithole (SAV), Matatiele, Eastern Cape</p></div></footer>
+<footer><div class="wrap"><p style="margin:0 auto"><b>HIVE.IX</b> by Anathi Sithole (SAV), Matatiele, Eastern Cape</p><p style="margin:8px auto 0;font-size:.8rem;opacity:.75">Roblox is a trademark of Roblox Corporation. HIVE.IX is not affiliated with Roblox.</p></div></footer>
 
 
 <button type="button" id="bubble">Hi, I'm IX Bot. Ask me!</button>
@@ -438,6 +439,17 @@ var ART={
   circ(c,w/2,y+sh/2,sh*(.17+.02*Math.sin(t*4)),'rgba(255,246,223,.92)');c.fillStyle='#ff2bd6';c.beginPath();var z=sh*.085;c.moveTo(w/2-z*.6,y+sh/2-z);c.lineTo(w/2+z,y+sh/2);c.lineTo(w/2-z*.6,y+sh/2+z);c.fill();
   box(c,x,y+sh+h*.04,sw,h*.018,9,'#4d3a70');box(c,x,y+sh+h*.04,sw*((t*.14)%1),h*.018,9,'#ffe600');circ(c,x+sw*((t*.14)%1),y+sh+h*.049,h*.022,'#eafcff');
   var fw=w*.19;for(var i=-1;i<7;i++){var fx=i*fw*1.12-(t*w*.12)%(fw*1.12);[y-h*.11,y+sh+h*.1].forEach(function(fy,j){box(c,fx,fy,fw,h*.07,5,['#ff2bd6','#00f0ff','#7a5cff'][((i+j+Math.floor(t*w*.12/(fw*1.12)))%3+3)%3])})}},
+ game:function(c,w,h,t,s){bg(c,w,h,'#12065c','#050212');var r=rng(s),u=w/20;
+  for(var i=0;i<26;i++){circ(c,r()*w,r()*h*.6,(Math.sin(t*2+i)+1.4)*w*.003,'#eafcff')}
+  var plats=[[.04,.74,.30],[.38,.62,.26],[.70,.50,.26]],cols=['#00f0ff','#ff2bd6','#ffe600'];
+  plats.forEach(function(q,i){var bob=Math.sin(t*1.5+i*2)*h*.012;box(c,w*q[0],h*q[1]+bob,w*q[2],u*1.1,u*.35,cols[i]);box(c,w*q[0],h*q[1]+bob+u*.8,w*q[2],u*.9,u*.3,'#25085c')});
+  for(var k=0;k<5;k++){var cx=w*(.14+k*.17),cy=h*(.52-.07*Math.sin(t*3+k))+(k>2?-h*.12:0);hex(c,cx,cy,u*.55);c.fillStyle='#ffe600';c.fill();c.strokeStyle='#fff6df';c.lineWidth=u*.12;c.stroke()}
+  var ph=(t*.55+s*.2)%3,seg=Math.floor(ph),f=ph-seg,a=plats[seg],b=plats[(seg+1)%3];
+  var ax=w*(a[0]+a[2]*.5),ay=h*a[1],bx=w*(b[0]+b[2]*.5),by=h*b[1];if(seg===2){bx=w*(plats[0][0]+plats[0][2]*.5);by=h*plats[0][1]}
+  var px=ax+(bx-ax)*f,py=ay+(by-ay)*f-Math.sin(f*Math.PI)*h*.2-u*3.2,sq=1+.1*Math.sin(f*Math.PI);
+  c.save();c.translate(px,py);c.scale(1/sq,sq);box(c,-u*.9,0,u*1.8,u*2,u*.3,'#ffe600');box(c,-u*.7,-u*1.5,u*1.4,u*1.4,u*.3,'#eafcff');circ(c,-u*.25,-u*.85,u*.13,'#0a0620');circ(c,u*.25,-u*.85,u*.13,'#0a0620');box(c,-u*1.35,u*.2,u*.45,u*1.3,u*.2,'#ff2bd6');box(c,u*.9,u*.2,u*.45,u*1.3,u*.2,'#ff2bd6');c.restore();
+  var gx=w*.5,gy=h*.9,gw=w*.4;box(c,gx-gw/2,gy-u*1.2,gw,u*2.4,u*1.1,'#140d3a');box(c,gx-gw/2+u*.25,gy-u*.95,gw-u*.5,u*1.9,u*.9,'#2c1a6b');
+  box(c,gx-gw*.36,gy-u*.18,u*1.5,u*.36,u*.1,'#eafcff');box(c,gx-gw*.36+u*.57,gy-u*.75,u*.36,u*1.5,u*.1,'#eafcff');circ(c,gx+gw*.22,gy-u*.35,u*.34,'#ff2bd6');circ(c,gx+gw*.32,gy+u*.2,u*.34,'#00f0ff')},
  ad:function(c,w,h,t,s){var cols=['#ffe600','#ff2bd6','#00f0ff','#7a5cff'],k=(Math.floor(t/1.8)+s)%4,words=['YOUR AD','NEW!','LOOK','SHARE IT'],m=(t/1.8)%1;bg(c,w,h,cols[k],cols[(k+1)%4]);
   c.save();c.translate(w/2,h/2);c.rotate(t*.25);for(var i=0;i<12;i++){c.rotate(TAU/12);c.fillStyle='rgba(255,246,223,.17)';c.beginPath();c.moveTo(0,0);c.lineTo(w,-w*.12);c.lineTo(w,w*.12);c.fill()}c.restore();
   var sc=1+Math.max(0,.4-m)*1.1;c.save();c.translate(w/2,h/2);c.rotate(-.09+Math.sin(t*3)*.025);c.scale(sc,sc);var bw=w*.74,bh=Math.min(h*.26,w*.34);box(c,-bw/2,-bh/2,bw,bh,bh*.2,'#0a0620');
@@ -473,7 +485,8 @@ var services=[
  ['Website generation','web','Websites that look great on phones and computers, with your story and contacts up front.',['Business sites','Portfolios','Landing pages'],'#00f0ff','','Website'],
  ['AI generation','orb','AI-made pictures, designs and writing, shaped to fit your brand.',['Pictures','Logos and designs','Text'],'#39ff88','','AI creation'],
  ['Video generation','video','Short videos that move, made for social media, events and product launches.',['Promo clips','Reels','Intros'],'#ff2bd6','','Video'],
- ['Ad generation','ad','Adverts that stop the scroll and tell people what you offer and how to reach you.',['Social ads','Posters','Flyers'],'#a98bff','','Ads']];
+ ['Ad generation','ad','Adverts that stop the scroll and tell people what you offer and how to reach you.',['Social ads','Posters','Flyers'],'#a98bff','','Ads'],
+ ['Roblox and game making','game','Roblox games and other games, from the first idea to something your friends can play.',['Roblox games','Mobile games','Game worlds'],'#ff9d00','','Games']];
 var stack=$('#stack');
 services.forEach(function(s,i){var a=document.createElement('article');a.className='service';a.style.cssText='--n:'+i+';--c:'+s[4];
   a.innerHTML='<div class="demo"><canvas aria-hidden="true"></canvas></div><div class="text"><h3>'+s[0]+'</h3><p>'+s[2]+'</p><ul>'+s[3].map(function(x){return'<li>'+x+'</li>'}).join('')+'</ul><a class="btn ghost" href="#contact">Ask for this</a></div>';
@@ -484,7 +497,7 @@ services.forEach(function(s,i){var a=document.createElement('article');a.classNa
 
 /* ---------- gallery ---------- */
 var sets=[[['peaks','Maluti dusk',11],['comb','Honey pulse',4],['app','App bloom',2],['ribbon','Berry waves',8],['video','Reel time',5],['orb','Mind orb',1]],
-          [['swarm','The swarm',6],['ad','Big shout',0],['web','Site builder',3],['peaks','Evening ridge',29],['ribbon','Silk run',17],['comb','Wax light',21]]];
+          [['swarm','The swarm',6],['ad','Big shout',0],['web','Site builder',3],['peaks','Evening ridge',29],['game','Game world',3],['ribbon','Silk run',17],['comb','Wax light',21]]];
 var tracks=$$('.track').map(function(tr,n){var lane=tr.firstElementChild,list=sets[n];
   for(var copy=0;copy<3;copy++)list.forEach(function(d){var b=document.createElement('button');b.type='button';b.className='card';b.setAttribute('aria-label',d[1]);
     if(copy){b.tabIndex=-1;b.setAttribute('aria-hidden','true')}var cv=document.createElement('canvas');var l=document.createElement('span');l.textContent=d[1];b.append(cv,l);lane.appendChild(b);addLive(cv,d[0],d[2]);
@@ -556,7 +569,7 @@ wipe();brush='Mirror';curve();brush='Honeycomb';
 
 /* ---------- contact ---------- */
 var need='Website';
-chipSet($('#needs'),['App','Website','AI creation','Video','Ads'],need,function(v){need=v;msg()});
+chipSet($('#needs'),['App','Website','Games','AI creation','Video','Ads'],need,function(v){need=v;msg()});
 function pick(v){need=v;$$('#needs button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.v===v)});msg()}
 function text(){var n=$('#name').value.trim(),d=$('#idea').value.trim();return'Hi SAV, '+(n?'my name is '+n+'. ':'')+'I need help with: '+need+'.'+(d?'\n\nMy idea: '+d:'')}
 function msg(){$('#send').href='https://wa.me/27838870080?text='+encodeURIComponent(text());$('#gmail').href='https://mail.google.com/mail/?view=cm&fs=1&to=sitholeanathifortune@gmail.com&su='+encodeURIComponent('HIVE.IX project: '+need)+'&body='+encodeURIComponent(text())}
@@ -571,7 +584,7 @@ $('#copymsg').onclick=function(){copy(text())};
 /* ---------- chat ---------- */
 var chat=$('#chat'),log=$('#log'),botbtn=$('#botbtn'),bubble=$('#bubble'),flow=null,greeted=false,talkT=0;
 botbtn.innerHTML=botSVG();$('#topbot').innerHTML=botSVG();
-var NEEDS=['App','Website','AI creation','Video','Ads'],MENU=['Start a project','Services','Prices','Contact','Who is SAV?'];
+var NEEDS=['App','Website','Games','AI creation','Video','Ads'],MENU=['Start a project','Services','Prices','Contact','Who is SAV?'];
 function bottom(){log.scrollTop=log.scrollHeight}
 function add(cls,txt){var d=document.createElement('div');d.className='msg '+cls;d.textContent=txt;log.appendChild(d);bottom()}
 function link(label,url){var a=document.createElement('a');a.className='btn';a.href=url;a.target='_blank';a.rel='noopener';a.textContent=label;log.appendChild(a);bottom()}
@@ -584,7 +597,7 @@ function openChat(){chat.hidden=false;bubble.hidden=true;botbtn.setAttribute('ar
 function closeChat(){chat.hidden=true;botbtn.setAttribute('aria-expanded','false');botbtn.focus()}
 botbtn.onclick=function(){if(chat.hidden)openChat();else closeChat()};bubble.onclick=openChat;$('#botclose').onclick=closeChat;
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!chat.hidden)closeChat()});
-function needOf(l){return /\bapps?\b/.test(l)?'App':/web|site/.test(l)?'Website':/video|reel/.test(l)?'Video':/\bad(d?s|vert\w*)?\b|poster|flyer/.test(l)?'Ads':/\bai\b|picture|logo|design/.test(l)?'AI creation':null}
+function needOf(l){return /roblox|\bgames?\b|gaming|obby/.test(l)?'Games':/\bapps?\b/.test(l)?'App':/web|site/.test(l)?'Website':/video|reel/.test(l)?'Video':/\bad(d?s|vert\w*)?\b|poster|flyer/.test(l)?'Ads':/\bai\b|picture|logo|design/.test(l)?'AI creation':null}
 function startFlow(n){flow={need:n,idea:'',name:'',step:n?'idea':'need'};
   if(n)say('Great, '+n+'. Tell me your idea in a sentence or two.',function(){quick(['Cancel'])});
   else say('What do you need?',function(){quick(NEEDS.concat('Cancel'))})}
@@ -602,8 +615,8 @@ function hear(raw){var v=raw.trim();if(!v)return;add('me',v);quick([]);var l=v.t
   else if(/contact|phone|number|whats ?app|call|e-?mail|gmail|reach/.test(l)){ans='WhatsApp or call: +27 83 887 0080\nEmail: sitholeanathifortune@gmail.com';btn=['Open WhatsApp',wa('Hi SAV!')]}
   else if(/where|location|address|based|matatiele/.test(l))ans='HIVE.IX is based in Matatiele, Eastern Cape, South Africa.';
   else if(/\bwho\b|\bsav\b|anathi|owner|about/.test(l))ans='SAV is Anathi Sithole, the owner of HIVE.IX.';
-  else if(/service|what.*(do|make|offer)/.test(l))ans='HIVE.IX does app generation, website generation, AI generation, video generation and adverts.';
-  else if(n2){ans='Yes, HIVE.IX does '+{App:'app generation',Website:'website generation','AI creation':'AI generation',Video:'video generation',Ads:'adverts'}[n2]+'. Tap "Start a project" and I will prepare your message.';flow=null}
+  else if(/service|what.*(do|make|offer)/.test(l))ans='HIVE.IX does app generation, website generation, Roblox and other game making, AI generation, video generation and adverts.';
+  else if(n2){ans='Yes, HIVE.IX does '+{App:'app generation',Website:'website generation','AI creation':'AI generation',Video:'video generation',Ads:'adverts',Games:'Roblox and other game making'}[n2]+'. Tap "Start a project" and I will prepare your message.';flow=null}
   else if(/^(hi|hello|hey|molo|sawubona|dumela)\b/.test(l))ans='Hello! Ask me about services, prices or contact details.';
   else if(/thank|enkosi|\bbye\b/.test(l))ans='You are welcome. Come back to the hive any time.';
   else{ans='I only know the basics. SAV can answer that one.';btn=['Send SAV this question',wa('Hi SAV, '+v)]}
@@ -614,8 +627,8 @@ window.addEventListener('pointermove',look);window.addEventListener('pointerdown
 setTimeout(function(){bubble.hidden=true},9000);
 
 /* ---------- ribbons, rotor, sparks, tilt ---------- */
-var ribbons=$$('.ribbon div');ribbons.forEach(function(r){var s='';for(var i=0;i<6;i++)s+='APPS ⬢ WEBSITES ⬢ AI ⬢ VIDEO ⬢ ADS ⬢ ';r.textContent=s});
-var words=['apps','websites','AI art','videos','ads'],wi=0,rotor=$('#rotor');
+var ribbons=$$('.ribbon div');ribbons.forEach(function(r){var s='';for(var i=0;i<6;i++)s+='APPS ⬢ WEBSITES ⬢ ROBLOX GAMES ⬢ AI ⬢ VIDEO ⬢ ADS ⬢ ';r.textContent=s});
+var words=['apps','websites','Roblox games','AI art','videos','ads'],wi=0,rotor=$('#rotor');
 if(!still)setInterval(function(){rotor.classList.add('flip');setTimeout(function(){rotor.textContent=words[++wi%words.length];rotor.classList.remove('flip')},250)},2000);
 document.addEventListener('pointerdown',function(e){if(still||e.target===paint)return;for(var i=0;i<7;i++){var s=document.createElement('i');s.className='spark';s.style.left=e.clientX-7+'px';s.style.top=e.clientY-7+'px';s.style.background=['#ffe600','#ff2bd6','#00f0ff','#39ff88'][i%4];
   s.style.setProperty('--dx',Math.cos(i*TAU/7)*60+'px');s.style.setProperty('--dy',Math.sin(i*TAU/7)*60+'px');document.body.appendChild(s);setTimeout(s.remove.bind(s),750)}});
