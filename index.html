@@ -1,6 +1,6 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
-<title>HIVE.IX | Apps, Websites, Roblox Games &amp; Ads in Matatiele</title>
-<meta name="description" content="HIVE.IX creates apps, websites, Roblox games and other games, AI designs, videos and adverts in Matatiele, Eastern Cape.">
+<title>HIVE.IX | Apps, Websites, Roblox Games, Security &amp; Ads in Matatiele</title>
+<meta name="description" content="HIVE.IX creates apps, websites, Roblox games and other games, security checks, AI designs, videos and adverts in Matatiele, Eastern Cape.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Manrope:wght@400;600;800&display=swap">
@@ -336,7 +336,8 @@ footer .wrap{padding-bottom:110px}
         <dt>Email</dt><dd>sitholeanathifortune@gmail.com</dd>
         <dt>Mobile</dt><dd>+27 83 887 0080</dd>
       </dl>
-      <p style="margin-top:18px"><b>Games:</b> SAV also makes Roblox games and other games, from first idea to something friends can play.</p>
+      <p style="margin-top:18px"><b>Security:</b> SAV also does ethical hacking and security checks, and tracking for your own business, always with the owner's permission.</p>
+      <p style="margin-top:12px"><b>Games:</b> SAV also makes Roblox games and other games, from first idea to something friends can play.</p>
     </div>
   </div>
 </section>
@@ -450,6 +451,14 @@ var ART={
   c.save();c.translate(px,py);c.scale(1/sq,sq);box(c,-u*.9,0,u*1.8,u*2,u*.3,'#ffe600');box(c,-u*.7,-u*1.5,u*1.4,u*1.4,u*.3,'#eafcff');circ(c,-u*.25,-u*.85,u*.13,'#0a0620');circ(c,u*.25,-u*.85,u*.13,'#0a0620');box(c,-u*1.35,u*.2,u*.45,u*1.3,u*.2,'#ff2bd6');box(c,u*.9,u*.2,u*.45,u*1.3,u*.2,'#ff2bd6');c.restore();
   var gx=w*.5,gy=h*.9,gw=w*.4;box(c,gx-gw/2,gy-u*1.2,gw,u*2.4,u*1.1,'#140d3a');box(c,gx-gw/2+u*.25,gy-u*.95,gw-u*.5,u*1.9,u*.9,'#2c1a6b');
   box(c,gx-gw*.36,gy-u*.18,u*1.5,u*.36,u*.1,'#eafcff');box(c,gx-gw*.36+u*.57,gy-u*.75,u*.36,u*1.5,u*.1,'#eafcff');circ(c,gx+gw*.22,gy-u*.35,u*.34,'#ff2bd6');circ(c,gx+gw*.32,gy+u*.2,u*.34,'#00f0ff')},
+ sec:function(c,w,h,t,s){bg(c,w,h,'#03200f','#050212');var cx=w/2,cy=h*.46,R=Math.min(w,h)*.36,r=rng(s);
+  for(var i=1;i<=3;i++){c.strokeStyle='rgba(57,255,136,'+(.18+.06*i)+')';c.lineWidth=w*.004;c.beginPath();c.arc(cx,cy,R*i/3,0,TAU);c.stroke()}
+  c.beginPath();c.moveTo(cx-R,cy);c.lineTo(cx+R,cy);c.moveTo(cx,cy-R);c.lineTo(cx,cy+R);c.stroke();
+  var a=t*1.6;for(var k=0;k<24;k++){var aa=a-k*.05;c.fillStyle='rgba(57,255,136,'+(.35-k*.014)+')';c.beginPath();c.moveTo(cx,cy);c.arc(cx,cy,R,aa-.05,aa);c.fill()}
+  for(var d=0;d<6;d++){var da=r()*TAU,dr=R*(.25+r()*.7),dd=((a-da)%TAU+TAU)%TAU,al=Math.max(0,1-dd/3);circ(c,cx+Math.cos(da)*dr,cy+Math.sin(da)*dr,w*.013,'rgba(255,230,0,'+al+')')}
+  var u=R*.34;c.fillStyle='#0a0620';c.strokeStyle='#00f0ff';c.lineWidth=w*.008;c.beginPath();c.moveTo(cx,cy-u*1.3);c.lineTo(cx+u,cy-u*.7);c.lineTo(cx+u,cy+u*.2);c.quadraticCurveTo(cx+u,cy+u*1.1,cx,cy+u*1.5);c.quadraticCurveTo(cx-u,cy+u*1.1,cx-u,cy+u*.2);c.lineTo(cx-u,cy-u*.7);c.closePath();c.fill();c.stroke();
+  c.strokeStyle='#39ff88';c.lineWidth=w*.014;c.lineCap='round';c.lineJoin='round';c.beginPath();c.moveTo(cx-u*.45,cy+u*.05);c.lineTo(cx-u*.1,cy+u*.4);c.lineTo(cx+u*.5,cy-u*.35);c.stroke();
+  c.fillStyle='#39ff88';c.font='700 '+w*.042+'px monospace';c.textAlign='center';var codes=['AUTHORISED','SCANNING','ALL CLEAR'];c.fillText(codes[Math.floor(t/1.6)%3],cx,h*.93)},
  ad:function(c,w,h,t,s){var cols=['#ffe600','#ff2bd6','#00f0ff','#7a5cff'],k=(Math.floor(t/1.8)+s)%4,words=['YOUR AD','NEW!','LOOK','SHARE IT'],m=(t/1.8)%1;bg(c,w,h,cols[k],cols[(k+1)%4]);
   c.save();c.translate(w/2,h/2);c.rotate(t*.25);for(var i=0;i<12;i++){c.rotate(TAU/12);c.fillStyle='rgba(255,246,223,.17)';c.beginPath();c.moveTo(0,0);c.lineTo(w,-w*.12);c.lineTo(w,w*.12);c.fill()}c.restore();
   var sc=1+Math.max(0,.4-m)*1.1;c.save();c.translate(w/2,h/2);c.rotate(-.09+Math.sin(t*3)*.025);c.scale(sc,sc);var bw=w*.74,bh=Math.min(h*.26,w*.34);box(c,-bw/2,-bh/2,bw,bh,bh*.2,'#0a0620');
@@ -486,7 +495,8 @@ var services=[
  ['AI generation','orb','AI-made pictures, designs and writing, shaped to fit your brand.',['Pictures','Logos and designs','Text'],'#39ff88','','AI creation'],
  ['Video generation','video','Short videos that move, made for social media, events and product launches.',['Promo clips','Reels','Intros'],'#ff2bd6','','Video'],
  ['Ad generation','ad','Adverts that stop the scroll and tell people what you offer and how to reach you.',['Social ads','Posters','Flyers'],'#a98bff','','Ads'],
- ['Roblox and game making','game','Roblox games and other games, from the first idea to something your friends can play.',['Roblox games','Mobile games','Game worlds'],'#ff9d00','','Games']];
+ ['Roblox and game making','game','Roblox games and other games, from the first idea to something your friends can play.',['Roblox games','Mobile games','Game worlds'],'#ff9d00','','Games'],
+ ['Security and tracking','sec','Ethical hacking and security checks for your own website, app or game, plus tracking for your own business. Done only with your permission.',['Security checks','Ethical hacking','Business tracking'],'#39ff88','','Security']];
 var stack=$('#stack');
 services.forEach(function(s,i){var a=document.createElement('article');a.className='service';a.style.cssText='--n:'+i+';--c:'+s[4];
   a.innerHTML='<div class="demo"><canvas aria-hidden="true"></canvas></div><div class="text"><h3>'+s[0]+'</h3><p>'+s[2]+'</p><ul>'+s[3].map(function(x){return'<li>'+x+'</li>'}).join('')+'</ul><a class="btn ghost" href="#contact">Ask for this</a></div>';
@@ -569,7 +579,7 @@ wipe();brush='Mirror';curve();brush='Honeycomb';
 
 /* ---------- contact ---------- */
 var need='Website';
-chipSet($('#needs'),['App','Website','Games','AI creation','Video','Ads'],need,function(v){need=v;msg()});
+chipSet($('#needs'),['App','Website','Games','Security','AI creation','Video','Ads'],need,function(v){need=v;msg()});
 function pick(v){need=v;$$('#needs button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.v===v)});msg()}
 function text(){var n=$('#name').value.trim(),d=$('#idea').value.trim();return'Hi SAV, '+(n?'my name is '+n+'. ':'')+'I need help with: '+need+'.'+(d?'\n\nMy idea: '+d:'')}
 function msg(){$('#send').href='https://wa.me/27838870080?text='+encodeURIComponent(text());$('#gmail').href='https://mail.google.com/mail/?view=cm&fs=1&to=sitholeanathifortune@gmail.com&su='+encodeURIComponent('HIVE.IX project: '+need)+'&body='+encodeURIComponent(text())}
@@ -584,7 +594,7 @@ $('#copymsg').onclick=function(){copy(text())};
 /* ---------- chat ---------- */
 var chat=$('#chat'),log=$('#log'),botbtn=$('#botbtn'),bubble=$('#bubble'),flow=null,greeted=false,talkT=0;
 botbtn.innerHTML=botSVG();$('#topbot').innerHTML=botSVG();
-var NEEDS=['App','Website','Games','AI creation','Video','Ads'],MENU=['Start a project','Services','Prices','Contact','Who is SAV?'];
+var NEEDS=['App','Website','Games','Security','AI creation','Video','Ads'],MENU=['Start a project','Services','Prices','Contact','Who is SAV?'];
 function bottom(){log.scrollTop=log.scrollHeight}
 function add(cls,txt){var d=document.createElement('div');d.className='msg '+cls;d.textContent=txt;log.appendChild(d);bottom()}
 function link(label,url){var a=document.createElement('a');a.className='btn';a.href=url;a.target='_blank';a.rel='noopener';a.textContent=label;log.appendChild(a);bottom()}
@@ -597,7 +607,7 @@ function openChat(){chat.hidden=false;bubble.hidden=true;botbtn.setAttribute('ar
 function closeChat(){chat.hidden=true;botbtn.setAttribute('aria-expanded','false');botbtn.focus()}
 botbtn.onclick=function(){if(chat.hidden)openChat();else closeChat()};bubble.onclick=openChat;$('#botclose').onclick=closeChat;
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!chat.hidden)closeChat()});
-function needOf(l){return /roblox|\bgames?\b|gaming|obby/.test(l)?'Games':/\bapps?\b/.test(l)?'App':/web|site/.test(l)?'Website':/video|reel/.test(l)?'Video':/\bad(d?s|vert\w*)?\b|poster|flyer/.test(l)?'Ads':/\bai\b|picture|logo|design/.test(l)?'AI creation':null}
+function needOf(l){return /secur|hack|protect|track/.test(l)?'Security':/roblox|\bgames?\b|gaming|obby/.test(l)?'Games':/\bapps?\b/.test(l)?'App':/web|site/.test(l)?'Website':/video|reel/.test(l)?'Video':/\bad(d?s|vert\w*)?\b|poster|flyer/.test(l)?'Ads':/\bai\b|picture|logo|design/.test(l)?'AI creation':null}
 function startFlow(n){flow={need:n,idea:'',name:'',step:n?'idea':'need'};
   if(n)say('Great, '+n+'. Tell me your idea in a sentence or two.',function(){quick(['Cancel'])});
   else say('What do you need?',function(){quick(NEEDS.concat('Cancel'))})}
@@ -615,8 +625,8 @@ function hear(raw){var v=raw.trim();if(!v)return;add('me',v);quick([]);var l=v.t
   else if(/contact|phone|number|whats ?app|call|e-?mail|gmail|reach/.test(l)){ans='WhatsApp or call: +27 83 887 0080\nEmail: sitholeanathifortune@gmail.com';btn=['Open WhatsApp',wa('Hi SAV!')]}
   else if(/where|location|address|based|matatiele/.test(l))ans='HIVE.IX is based in Matatiele, Eastern Cape, South Africa.';
   else if(/\bwho\b|\bsav\b|anathi|owner|about/.test(l))ans='SAV is Anathi Sithole, the owner of HIVE.IX.';
-  else if(/service|what.*(do|make|offer)/.test(l))ans='HIVE.IX does app generation, website generation, Roblox and other game making, AI generation, video generation and adverts.';
-  else if(n2){ans='Yes, HIVE.IX does '+{App:'app generation',Website:'website generation','AI creation':'AI generation',Video:'video generation',Ads:'adverts',Games:'Roblox and other game making'}[n2]+'. Tap "Start a project" and I will prepare your message.';flow=null}
+  else if(/service|what.*(do|make|offer)/.test(l))ans='HIVE.IX does app generation, website generation, Roblox and other game making, security checks and ethical hacking with permission, AI generation, video generation and adverts.';
+  else if(n2){ans='Yes, HIVE.IX does '+{App:'app generation',Website:'website generation','AI creation':'AI generation',Video:'video generation',Ads:'adverts',Games:'Roblox and other game making',Security:'security checks and ethical hacking, only with the owner\'s permission, and tracking for your own business'}[n2]+'. Tap "Start a project" and I will prepare your message.';flow=null}
   else if(/^(hi|hello|hey|molo|sawubona|dumela)\b/.test(l))ans='Hello! Ask me about services, prices or contact details.';
   else if(/thank|enkosi|\bbye\b/.test(l))ans='You are welcome. Come back to the hive any time.';
   else{ans='I only know the basics. SAV can answer that one.';btn=['Send SAV this question',wa('Hi SAV, '+v)]}
@@ -627,7 +637,7 @@ window.addEventListener('pointermove',look);window.addEventListener('pointerdown
 setTimeout(function(){bubble.hidden=true},9000);
 
 /* ---------- ribbons, rotor, sparks, tilt ---------- */
-var ribbons=$$('.ribbon div');ribbons.forEach(function(r){var s='';for(var i=0;i<6;i++)s+='APPS ⬢ WEBSITES ⬢ ROBLOX GAMES ⬢ AI ⬢ VIDEO ⬢ ADS ⬢ ';r.textContent=s});
+var ribbons=$$('.ribbon div');ribbons.forEach(function(r){var s='';for(var i=0;i<6;i++)s+='APPS ⬢ WEBSITES ⬢ ROBLOX GAMES ⬢ SECURITY ⬢ AI ⬢ VIDEO ⬢ ADS ⬢ ';r.textContent=s});
 var words=['apps','websites','Roblox games','AI art','videos','ads'],wi=0,rotor=$('#rotor');
 if(!still)setInterval(function(){rotor.classList.add('flip');setTimeout(function(){rotor.textContent=words[++wi%words.length];rotor.classList.remove('flip')},250)},2000);
 document.addEventListener('pointerdown',function(e){if(still||e.target===paint)return;for(var i=0;i<7;i++){var s=document.createElement('i');s.className='spark';s.style.left=e.clientX-7+'px';s.style.top=e.clientY-7+'px';s.style.background=['#ffe600','#ff2bd6','#00f0ff','#39ff88'][i%4];
