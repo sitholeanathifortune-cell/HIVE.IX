@@ -6,18 +6,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>LIXAN.CC — An AI company you can open and watch</title>
   <meta name="description" content="LIXAN.CC is an AI-run digital company founded by Anathi Sithole (SAV). Every department has its own AI agent. The live office app runs on your own PC.">
-  <meta name="theme-color" content="#060a1a">
+  <meta name="theme-color" content="#000000">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23060a1a'/%3E%3Cpolygon points='32,6 54,19 54,45 32,58 10,45 10,19' fill='none' stroke='%2300f0ff' stroke-width='4' stroke-linejoin='round'/%3E%3Cpath d='M25 20 v24 h16' fill='none' stroke='%23e9f2ff' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='47' cy='21' r='3' fill='%23ffe600'/%3E%3C/svg%3E">
   <style>
     :root {
-      --navy: #050818;
-      --panel: rgba(12, 20, 50, 0.78);
-      --line: rgba(0, 240, 255, 0.18);
-      --cyan: #00f0ff;
-      --magenta: #ff2bd6;
-      --yellow: #ffe600;
-      --text: #e9f2ff;
-      --muted: #8da2c9;
+      --navy: #000000;
+      --panel: rgba(12, 12, 12, 0.78);
+      --line: rgba(255,255,255, 0.18);
+      --cyan: #00e5ff;
+      --magenta: #ff4dd8;
+      --yellow: #ffe14d;
+      --text: #ffffff;
+      --muted: #a9b7c0;
       --font: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
     }
     * { box-sizing: border-box; }
@@ -29,17 +29,17 @@
       font-size: 16px;
       line-height: 1.55;
       background:
-        radial-gradient(900px 600px at 10% -10%, rgba(0, 240, 255, 0.16), transparent 60%),
-        radial-gradient(800px 600px at 100% 0%, rgba(255, 43, 214, 0.14), transparent 60%),
-        radial-gradient(700px 500px at 50% 110%, rgba(255, 230, 0, 0.08), transparent 60%),
+        radial-gradient(900px 600px at 10% -10%, rgba(255,255,255, 0.16), transparent 60%),
+        radial-gradient(800px 600px at 100% 0%, rgba(255,255,255, 0.14), transparent 60%),
+        radial-gradient(700px 500px at 50% 110%, rgba(255,255,255, 0.08), transparent 60%),
         var(--navy);
       background-attachment: fixed;
     }
     .grid {
       position: fixed; inset: 0; pointer-events: none; z-index: 0;
       background-image:
-        linear-gradient(rgba(0, 240, 255, 0.045) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(0, 240, 255, 0.045) 1px, transparent 1px);
+        linear-gradient(rgba(255,255,255, 0.045) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255, 0.045) 1px, transparent 1px);
       background-size: 44px 44px;
       mask-image: radial-gradient(ellipse at 50% 15%, #000 20%, transparent 80%);
       -webkit-mask-image: radial-gradient(ellipse at 50% 15%, #000 20%, transparent 80%);
@@ -47,39 +47,39 @@
     main { position: relative; z-index: 1; max-width: 980px; margin: 0 auto; padding: 34px 20px 70px; }
 
     header.hero { display: flex; align-items: center; gap: 26px; flex-wrap: wrap; padding: 10px 0 26px; }
-    .logo { width: 132px; height: 132px; flex-shrink: 0; filter: drop-shadow(0 0 18px rgba(0, 240, 255, 0.45)); animation: float 5s ease-in-out infinite; }
+    .logo { width: 132px; height: 132px; flex-shrink: 0; filter: drop-shadow(0 0 18px rgba(255,255,255, 0.45)); animation: float 5s ease-in-out infinite; }
     @keyframes float { 50% { transform: translateY(-6px); } }
     .name { margin: 0 0 6px; font-size: 54px; letter-spacing: 3px; line-height: 1; font-weight: 800; }
-    .name span { color: var(--magenta); text-shadow: 0 0 24px rgba(255, 43, 214, 0.5); }
+    .name span { color: var(--magenta); text-shadow: 0 0 24px rgba(255,255,255, 0.5); }
     .tagline { margin: 0 0 10px; color: var(--yellow); font-weight: 700; font-size: 18px; }
-    .mission { margin: 0 0 14px; color: #c8d6f2; max-width: 620px; }
+    .mission { margin: 0 0 14px; color: #d0dde3; max-width: 620px; }
     .chips { display: flex; gap: 8px; flex-wrap: wrap; }
     .chip {
       font-size: 12.5px; padding: 4px 12px; border-radius: 999px;
-      border: 1px solid rgba(0, 240, 255, 0.32); color: var(--cyan); background: rgba(0, 240, 255, 0.06);
+      border: 1px solid rgba(255,255,255, 0.32); color: var(--cyan); background: rgba(255,255,255, 0.06);
     }
 
     .run {
       margin: 8px 0 30px;
       border-radius: 18px;
       padding: 20px 22px;
-      background: linear-gradient(180deg, rgba(0, 240, 255, 0.07), transparent 60%), var(--panel);
-      border: 1px solid rgba(0, 240, 255, 0.34);
-      box-shadow: 0 0 34px rgba(0, 240, 255, 0.08);
+      background: linear-gradient(180deg, rgba(255,255,255, 0.07), transparent 60%), var(--panel);
+      border: 1px solid rgba(255,255,255, 0.34);
+      box-shadow: 0 0 34px rgba(255,255,255, 0.08);
       backdrop-filter: blur(6px);
     }
     .run h2 { margin: 0 0 6px; font-size: 19px; }
     .run p { margin: 0 0 12px; color: var(--muted); font-size: 14.5px; }
     pre {
       margin: 0 0 12px; padding: 13px 15px; border-radius: 12px; overflow-x: auto;
-      background: rgba(3, 7, 22, 0.9); border: 1px solid rgba(140, 170, 230, 0.2);
+      background: rgba(0,0,0, 0.9); border: 1px solid rgba(255,255,255, 0.2);
       color: var(--text); font-family: Consolas, "Cascadia Mono", Menlo, monospace; font-size: 14px; line-height: 1.7;
     }
     pre b { color: var(--cyan); font-weight: 600; }
     .open {
       display: inline-block; padding: 8px 16px; border-radius: 999px; font-weight: 700; font-size: 14px;
-      color: #031018; background: linear-gradient(90deg, var(--cyan), #6ff6ff);
-      box-shadow: 0 0 20px rgba(0, 240, 255, 0.35); text-decoration: none; margin-right: 8px;
+      color: #000000; background: linear-gradient(90deg, var(--cyan), #ffffff);
+      box-shadow: 0 0 20px rgba(255,255,255, 0.35); text-decoration: none; margin-right: 8px;
     }
     .note { font-size: 13px; color: var(--muted); margin: 10px 0 0; }
 
@@ -92,7 +92,7 @@
     .dept .ico {
       width: 38px; height: 38px; flex-shrink: 0; border-radius: 11px;
       display: inline-flex; align-items: center; justify-content: center;
-      font-size: 18px; color: var(--cyan); background: rgba(0, 240, 255, 0.1); border: 1px solid rgba(0, 240, 255, 0.32);
+      font-size: 18px; color: var(--cyan); background: rgba(255,255,255, 0.1); border: 1px solid rgba(255,255,255, 0.32);
     }
     .dept b { display: block; font-size: 15px; }
     .dept small { color: var(--muted); font-size: 12.5px; line-height: 1.35; display: block; }
@@ -104,6 +104,23 @@
     footer { border-top: 1px solid var(--line); padding-top: 18px; color: var(--muted); font-size: 13px; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
     footer a { color: var(--cyan); text-decoration: none; }
     footer a:hover { text-decoration: underline; }
+
+    /* neon accents (black base, more colour) */
+    :root { --violet: #a855ff; --lime: #5cff9d; --blue: #3d7bff; --orange: #ff9f43; }
+    body { background: radial-gradient(900px 600px at 10% -10%, rgba(0,229,255,.20), transparent 60%), radial-gradient(800px 600px at 100% 0%, rgba(168,85,255,.20), transparent 60%), radial-gradient(700px 500px at 50% 110%, rgba(255,77,216,.14), transparent 60%), var(--navy); background-attachment: fixed; }
+    .logo { filter: drop-shadow(0 0 16px rgba(0,229,255,.55)) drop-shadow(0 0 30px rgba(168,85,255,.4)); }
+    .name span { color: var(--cyan); text-shadow: 0 0 24px rgba(0,229,255,.65), 0 0 50px rgba(168,85,255,.45); }
+    .open { background: linear-gradient(90deg, var(--cyan), var(--violet)); color: #ffffff; box-shadow: 0 0 20px rgba(0,229,255,.45); }
+    .run { border-color: rgba(0,229,255,.4); box-shadow: 0 0 34px rgba(168,85,255,.2); }
+    .dept:nth-child(3n+1) .ico { color: var(--cyan); border-color: rgba(0,229,255,.5); background: rgba(0,229,255,.1); }
+    .dept:nth-child(3n+2) .ico { color: var(--magenta); border-color: rgba(255,77,216,.5); background: rgba(255,77,216,.1); }
+    .dept:nth-child(3n) .ico { color: var(--violet); border-color: rgba(168,85,255,.5); background: rgba(168,85,255,.1); }
+    .how div:nth-child(1) { border-color: rgba(0,229,255,.4); }
+    .how div:nth-child(2) { border-color: rgba(92,255,157,.4); }
+    .how div:nth-child(3) { border-color: rgba(255,77,216,.4); }
+    .how div:nth-child(1) b { color: var(--cyan); }
+    .how div:nth-child(2) b { color: var(--lime); }
+    .how div:nth-child(3) b { color: var(--magenta); }
 
     @media (max-width: 700px) {
       main { padding: 22px 16px 50px; }
@@ -123,15 +140,15 @@
       <svg class="logo" viewBox="0 0 64 64" aria-hidden="true">
         <defs>
           <linearGradient id="hex" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0" stop-color="#00f0ff"/>
-            <stop offset=".5" stop-color="#ff2bd6"/>
-            <stop offset="1" stop-color="#ffe600"/>
+            <stop offset="0" stop-color="#00e5ff"/>
+            <stop offset=".5" stop-color="#ffffff"/>
+            <stop offset="1" stop-color="#a855ff"/>
           </linearGradient>
         </defs>
-        <polygon points="32,4 56,18 56,46 32,60 8,46 8,18" fill="rgba(0,240,255,.07)" stroke="url(#hex)" stroke-width="3.5" stroke-linejoin="round"/>
-        <polygon points="32,12 49,21.9 49,42.1 32,52 15,42.1 15,21.9" fill="none" stroke="rgba(255,43,214,.35)" stroke-width="1"/>
-        <path d="M24 19 v25 h17" fill="none" stroke="#e9f2ff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-        <circle cx="47" cy="20" r="3" fill="#ffe600"/>
+        <polygon points="32,4 56,18 56,46 32,60 8,46 8,18" fill="rgba(0,229,255,.08)" stroke="url(#hex)" stroke-width="3.5" stroke-linejoin="round"/>
+        <polygon points="32,12 49,21.9 49,42.1 32,52 15,42.1 15,21.9" fill="none" stroke="rgba(168,85,255,.45)" stroke-width="1"/>
+        <path d="M24 19 v25 h17" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="47" cy="20" r="3" fill="#ff4dd8"/>
       </svg>
       <div>
         <h1 class="name">LIXAN<span>.CC</span></h1>
